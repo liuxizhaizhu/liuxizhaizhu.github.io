@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /css/
+Disallow: /Inject/
+Disallow: /img/
+
+Sitemap: https://liuxizhaizhu.github.io/sitemap.xml

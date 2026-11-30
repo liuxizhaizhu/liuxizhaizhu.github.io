@@ -10,7 +10,13 @@
 // 在const config里面可修改目标日期和添加目标
 const CountdownTimer = (() => {
     const config = {
-        targetDate: "2026-02-17",
+        // 春节日期表（农历新年）：2027-02-06 / 2028-01-26 / 2029-02-13 / 2030-02-03
+        // 自动取第一个尚未到来的春节，避免倒计时出现负数
+        targetDate: (function () {
+            const table = ["2027-02-06", "2028-01-26", "2029-02-13", "2030-02-03"];
+            const today = new Date(); today.setHours(0, 0, 0, 0);
+            return table.find(d => new Date(d) >= today) || table[table.length - 1];
+        })(),
         targetName: "春节",
         units: {
             day: { text: "今日", unit: "小时" },
@@ -210,19 +216,10 @@ const CountdownTimer = (() => {
 
 
 
-
-
-
-
-
-
-
-
-
-
 // ===========================显示FPS功能开始================================
 // 有对应的CSS
-if (window.localStorage.getItem("fpson") == undefined || window.localStorage.getItem("fpson") == "1") {
+var fpsEl = document.getElementById("fps");
+if (fpsEl && window.localStorage.getItem("fpson") === "1") {
   var rAF = function () {
     return (
       window.requestAnimationFrame ||
@@ -270,8 +267,8 @@ if (window.localStorage.getItem("fpson") == undefined || window.localStorage.get
   }
 
   loop();
-} else {
-  document.getElementById("fps").style = "display:none!important"
+} else if (fpsEl) {
+  fpsEl.style.display = "none";
 }
 
 // ===========================显示FPS功能开始===========================================
@@ -299,7 +296,7 @@ if (window.localStorage.getItem("fpson") == undefined || window.localStorage.get
     // --- Anzhiyu 自定义音乐播放器 ---
     // --- 主要配置 ---
     const anzhiyuPlayerConfig = {
-        apiBaseUrl: "https://api.qcxz.ink/",
+        apiBaseUrl: "https://api.injahow.cn/meting/", // 原 api.qcxz.ink 已失效
         defaultPlaylistId: "13246971912",//"7526297568",
         defaultServer: "netease",
         defaultCoverArt: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",

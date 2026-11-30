@@ -232,8 +232,10 @@ window.addEventListener("load", () => {
                   const element = dataTags[i].trim();
 
                   str +=
-                    '<a class="tag-list" href="/tags/' +
-                    element +
+                    '<a class="tag-list" href="' +
+                    (GLOBAL_CONFIG.localSearch.tagDir || "/tags") +
+                    "/" +
+                    encodeURIComponent(element) +
                     '/" data-pjax-state="" one-link-mark="yes">#' +
                     element +
                     "</a>";

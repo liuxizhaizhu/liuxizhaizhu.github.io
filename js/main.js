@@ -570,11 +570,11 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!scrollBottomFirstFlag && waterfallResult + 100 >= document.documentElement.clientHeight) {
           console.info(waterfallResult, document.documentElement.clientHeight);
           setTimeout(() => {
-            waterfall("#waterfall");
+            typeof waterfall === "function" && waterfall("#waterfall");
           }, 500);
         } else {
           setTimeout(() => {
-            waterfallDom && waterfall("#waterfall");
+            waterfallDom && typeof waterfall === "function" && waterfall("#waterfall");
           }, 500);
         }
       }
@@ -1666,13 +1666,13 @@ document.addEventListener("DOMContentLoaded", function () {
               rightSideFn.darkmode();
               break;
             case 70:
-              pjax.loadUrl("/fcircle/");
+              pjax.loadUrl("/friendsLink/fcircle/");
               break;
             case 76:
-              pjax.loadUrl("/link/");
+              pjax.loadUrl("/friendsLink/link/");
               break;
             case 80:
-              pjax.loadUrl("/about/");
+              pjax.loadUrl("/abouts/about/");
               break;
             default:
               break;

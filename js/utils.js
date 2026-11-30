@@ -592,7 +592,7 @@ const anzhiyu = {
     const waterfallEl = document.getElementById("waterfall");
     if (waterfallEl) {
       setTimeout(function () {
-        waterfall(waterfallEl);
+        typeof waterfall === "function" && waterfall(waterfallEl);
         waterfallEl.classList.add("show");
       }, 800);
     }

@@ -1,9 +1,8 @@
-/* 字体css */
-@font-face 
-{
+/* 字体css —— 黄楷体按实际用字裁剪为单个 woff2（原 5.7MB TTF 会拖垮首屏） */
+/* 子集由 fontTools 生成：收录站点全部页面/文章实际出现的 1169 个字，约 439KB */
+/* 未收录的生僻字会由 font-family 里的后备字体接管，不会出现方框 */
+@font-face {
   font-family: 'HuangkaihuaLawyerFont';
-  /* < !-- 其中HuangkaihuaLawyerFont是引入的字体的名称，可以自定义 -->font-display: swap; */
-  src: url('/Inject/css/ttf/huangkaihuaLawyerfont-2.ttf') format("truetype");
-  /* < !-- url中填写自己的字体地址，我使用的是本地文件夹所以用的是相对路径，如果是外部引用的话在其中写入链接地址就好了 --> */
-
+  font-display: swap;
+  src: url('/Inject/css/ttf/subset/hk.woff2') format('woff2');
 }
