@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/posts/6/</loc>
+    <loc>https://liuxizhaizhu.github.io/posts/5/</loc>
     
     <lastmod>2025-09-07</lastmod>
     
@@ -11,7 +11,7 @@
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/posts/5/</loc>
+    <loc>https://liuxizhaizhu.github.io/posts/6/</loc>
     
     <lastmod>2025-09-07</lastmod>
     
@@ -242,20 +242,6 @@
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/articles/tags/%E5%8D%9A%E5%AE%A2%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://liuxizhaizhu.github.io/articles/tags/Hexo/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://liuxizhaizhu.github.io/articles/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -277,7 +263,7 @@
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/articles/tags/%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F/</loc>
+    <loc>https://liuxizhaizhu.github.io/articles/tags/Test/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -291,7 +277,21 @@
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/articles/tags/Test/</loc>
+    <loc>https://liuxizhaizhu.github.io/articles/tags/%E5%8D%9A%E5%AE%A2%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://liuxizhaizhu.github.io/articles/tags/Hexo/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://liuxizhaizhu.github.io/articles/tags/%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -321,14 +321,14 @@
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/articles/categories/%E5%8D%9A%E5%AE%A2%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B0/</loc>
+    <loc>https://liuxizhaizhu.github.io/articles/categories/Test/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://liuxizhaizhu.github.io/articles/categories/Test/</loc>
+    <loc>https://liuxizhaizhu.github.io/articles/categories/%E5%8D%9A%E5%AE%A2%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B0/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
